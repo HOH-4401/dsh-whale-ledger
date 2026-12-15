@@ -1,0 +1,77 @@
+{
+  "name": "dsh-whale-ledger",
+  "version": "0.1.0",
+  "description": "dsh-go 手机原生小鲸鱼记账插件：DeepSeek 余额、今日已用、峰谷倒计时、逐轮消耗与换图。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "icon.png",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "PROVENANCE.md",
+    "PUBLISH.md",
+    "market-entry.json"
+  ],
+  "icon": "./icon.png",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-go",
+    "deepseek",
+    "balance",
+    "cost",
+    "whale",
+    "ledger"
+  ],
+  "author": "HOH-4401",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HOH-4401/dsh-whale-ledger.git"
+  },
+  "homepage": "https://github.com/HOH-4401/dsh-whale-ledger#readme",
+  "bugs": {
+    "url": "https://github.com/HOH-4401/dsh-whale-ledger/issues"
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "小鲸鱼记账", "en": "Whale Ledger" },
+    "icon": "wallet",
+    "assets": "assets",
+    "capabilities": ["files"],
+    "contributes": {
+      "composer.strip": [
+        { "id": "whale-strip", "icon": "coin", "panel": "whale" }
+      ],
+      "panels": [
+        {
+          "id": "whale",
+          "title": { "zh": "小鲸鱼记账", "en": "Whale Ledger" },
+          "icon": "wallet",
+          "placement": ["session.tab", "features"]
+        }
+      ],
+      "turn.note": [
+        { "id": "whale-note" }
+      ]
+    }
+  }
+}
