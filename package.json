@@ -1,6 +1,6 @@
 {
   "name": "dsh-whale-ledger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "dsh-go 手机原生小鲸鱼记账插件：DeepSeek 余额、今日已用、峰谷倒计时、逐轮消耗与换图。",
   "type": "module",
   "main": "./lib/index.js",
