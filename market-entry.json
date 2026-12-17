@@ -1,13 +1,13 @@
 {
   "name": "dsh-whale-ledger",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "title": {
     "zh": "小鲸鱼记账",
     "en": "Whale Ledger"
   },
   "summary": {
-    "zh": "在 dsh-go 手机原生界面显示 DeepSeek 余额、今日已用、峰谷倒计时和每轮花费，支持换图。",
-    "en": "Shows DeepSeek balance, today's spend, peak/off-peak countdown, and per-turn cost in the dsh-go native UI, with a custom image."
+    "zh": "在 dsh-go 手机原生界面显示 DeepSeek 余额、今日已用、峰谷倒计时和每轮花费。",
+    "en": "Shows DeepSeek balance, today's spend, peak/off-peak countdown, and per-turn cost in the dsh-go native UI."
   },
   "category": "usage",
   "tags": ["quota", "android"],

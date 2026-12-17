@@ -1,7 +1,7 @@
 {
   "name": "dsh-whale-ledger",
-  "version": "0.1.1",
-  "description": "dsh-go 手机原生小鲸鱼记账插件：DeepSeek 余额、今日已用、峰谷倒计时、逐轮消耗与换图。",
+  "version": "0.1.2",
+  "description": "dsh-go 手机原生小鲸鱼记账插件：DeepSeek 余额、今日已用、峰谷倒计时与逐轮消耗。",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
@@ -56,7 +56,6 @@
     "title": { "zh": "小鲸鱼记账", "en": "Whale Ledger" },
     "icon": "wallet",
     "assets": "assets",
-    "capabilities": ["files"],
     "contributes": {
       "composer.strip": [
         { "id": "whale-strip", "icon": "coin", "panel": "whale" }
